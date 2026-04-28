@@ -24,6 +24,7 @@ modules:
       - cargo fetch --offline --manifest-path Cargo.toml --verbose
       - cargo build --offline --release --no-default-features --features dynamic_loading_feature
       - install -Dm 755 -t "$FLATPAK_DEST"/bin target/release/amdgpu_top
+      - install -Dm 755 -t "$FLATPAK_DEST"/share/man/man1 docs/amdgpu_top.1
       - |
         set -eu
         for i in amdgpu_top amdgpu_top-tui
