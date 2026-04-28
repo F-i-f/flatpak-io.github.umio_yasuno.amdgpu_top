@@ -36,7 +36,6 @@ modules:
       - sed -i -re "/<launchable[> ]/s!(<launchable[^>]+>)([^<]+\.desktop<)!\\1${FLATPAK_ID%.*}.\\2!"
                 -e 's!^(.*<url type=")homepage(".*</url>.*)$!&\n\1vcs-browser\2!'
           "$FLATPAK_DEST"/share/metainfo/"$FLATPAK_ID".metainfo.xml
-      - cat "$FLATPAK_DEST"/share/metainfo/"$FLATPAK_ID".metainfo.xml
       - |
         set -eu
         for icon in 48 64 128 256 512; do
