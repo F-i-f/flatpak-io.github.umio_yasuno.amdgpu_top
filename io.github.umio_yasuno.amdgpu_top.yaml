@@ -40,7 +40,7 @@ modules:
       - |
         set -eu
         for icon in 48 64 128 256 512; do
-          install -Dm 644 $FLATPAK_ID-$icon.png /app/share/icons/hicolor/${icon}x${icon}/apps/${FLATPAK_ID}.png || exit $?
+          install -Dm 644 $FLATPAK_ID-$icon.png "$FLATPAK_DEST"/share/icons/hicolor/${icon}x${icon}/apps/${FLATPAK_ID}.png || exit $?
         done
     sources:
       - type: git
