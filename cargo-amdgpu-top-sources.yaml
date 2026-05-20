@@ -2,8 +2,8 @@
     {
         "type": "git",
         "url": "https://github.com/umio-yasuno/libdrm-amdgpu-sys-rs",
-        "commit": "7714cb3f810342d22c56154cf8501d072759709a",
-        "dest": "flatpak-cargo/git/libdrm-amdgpu-sys-rs-7714cb3"
+        "commit": "c87eff736523054247f1192796a5f47560cd35db",
+        "dest": "flatpak-cargo/git/libdrm-amdgpu-sys-rs-c87eff7"
     },
     {
         "type": "archive",
@@ -3193,12 +3193,12 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libdrm-amdgpu-sys-rs-7714cb3/.\" \"cargo/vendor/libdrm_amdgpu_sys\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libdrm-amdgpu-sys-rs-c87eff7/.\" \"cargo/vendor/libdrm_amdgpu_sys\""
         ]
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"libdrm_amdgpu_sys\"\nversion = \"0.8.13\"\nedition = \"2024\"\nbuild = \"build.rs\"\nlicense = \"MIT\"\nauthors = [\"Umio Yasuno <coelacanth_dream@proton.me>\"]\ndescription = \"libdrm_amdgpu bindings for Rust, and some methods ported from Mesa3D.\"\nrepository = \"https://github.com/Umio-Yasuno/libdrm-amdgpu-sys-rs\"\nkeywords = [\"amdgpu\", \"libdrm\"]\nlinks = \"drm, drm_amdgpu\"\n\n[features]\ndefault = [\"link_drm\"]\nbuildtime_bindgen = [\"dep:bindgen\", \"dep:pkg-config\"]\nlink_drm = []\ndynamic_loading = [\"dep:libloading\"]\nconvert_amdgpu_ids = []\n\n[lib]\npath = \"lib.rs\"\ndoctest = false\n\n[dependencies.libc]\nversion = \"0.2\"\ndefault-features = false\n\n[dependencies.libloading]\nversion = \"0.8\"\noptional = true\n\n[build-dependencies.bindgen]\nversion = \"0.72\"\noptional = true\n\n[build-dependencies.pkg-config]\nversion = \"0.3\"\noptional = true\n\n[[example]]\nname = \"amdgpu_info\"\nrequired-features = []\n\n[[example]]\nname = \"vbios_dump\"\nrequired-features = []\n\n[[example]]\nname = \"vbios_parser\"\nrequired-features = []\n\n[[example]]\nname = \"gpu_metrics\"\nrequired-features = []\n\n[[example]]\nname = \"stable_pstate\"\nrequired-features = []\n\n[[example]]\nname = \"pp_table\"\nrequired-features = []\n",
+        "contents": "[package]\nname = \"libdrm_amdgpu_sys\"\nversion = \"0.8.14\"\nedition = \"2024\"\nbuild = \"build.rs\"\nlicense = \"MIT\"\nauthors = [\"Umio Yasuno <coelacanth_dream@proton.me>\"]\ndescription = \"libdrm_amdgpu bindings for Rust, and some methods ported from Mesa3D.\"\nrepository = \"https://github.com/Umio-Yasuno/libdrm-amdgpu-sys-rs\"\nkeywords = [\"amdgpu\", \"libdrm\"]\nlinks = \"drm, drm_amdgpu\"\n\n[features]\ndefault = [\"link_drm\"]\nbuildtime_bindgen = [\"dep:bindgen\", \"dep:pkg-config\"]\nlink_drm = []\ndynamic_loading = [\"dep:libloading\"]\nconvert_amdgpu_ids = []\n\n[lib]\npath = \"lib.rs\"\ndoctest = false\n\n[dependencies.libc]\nversion = \"0.2\"\ndefault-features = false\n\n[dependencies.libloading]\nversion = \"0.8\"\noptional = true\n\n[build-dependencies.bindgen]\nversion = \"0.72\"\noptional = true\n\n[build-dependencies.pkg-config]\nversion = \"0.3\"\noptional = true\n\n[[example]]\nname = \"amdgpu_info\"\nrequired-features = []\n\n[[example]]\nname = \"vbios_dump\"\nrequired-features = []\n\n[[example]]\nname = \"vbios_parser\"\nrequired-features = []\n\n[[example]]\nname = \"gpu_metrics\"\nrequired-features = []\n\n[[example]]\nname = \"stable_pstate\"\nrequired-features = []\n\n[[example]]\nname = \"pp_table\"\nrequired-features = []\n",
         "dest": "cargo/vendor/libdrm_amdgpu_sys",
         "dest-filename": "Cargo.toml"
     },
@@ -6811,7 +6811,7 @@
     },
     {
         "type": "inline",
-        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/umio-yasuno/libdrm-amdgpu-sys-rs\"]\ngit = \"https://github.com/umio-yasuno/libdrm-amdgpu-sys-rs\"\nreplace-with = \"vendored-sources\"\nrev = \"7714cb3f810342d22c56154cf8501d072759709a\"\n",
+        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/umio-yasuno/libdrm-amdgpu-sys-rs\"]\ngit = \"https://github.com/umio-yasuno/libdrm-amdgpu-sys-rs\"\nreplace-with = \"vendored-sources\"\nrev = \"c87eff736523054247f1192796a5f47560cd35db\"\n",
         "dest": "cargo",
         "dest-filename": "config"
     }
